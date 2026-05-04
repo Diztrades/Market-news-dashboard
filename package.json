@@ -1,0 +1,17 @@
+{
+  "name": "market-news-bot",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.8.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @market-news-bot/api dev",
+    "dev:web": "pnpm --filter @market-news-bot/web dev",
+    "dev:worker": "pnpm --filter @market-news-bot/worker dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
